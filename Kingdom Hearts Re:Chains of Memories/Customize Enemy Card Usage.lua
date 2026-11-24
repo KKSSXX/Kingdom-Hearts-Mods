@@ -1,0 +1,402 @@
+LUAGUI_NAME = "Customize Enemy Card Usage"
+LUAGUI_AUTH = "KSX"
+LUAGUI_DESC = "Customize Enemy Card Usage"
+
+IsEpicGLVersion = 0x616149
+IsSteamGLVersion = 0x6116C1
+IsSteamJPVersion = 0x611671
+
+function _OnInit()
+	if ENGINE_TYPE == "BACKEND" then
+	epicgames = 0
+	stmgames = 0
+	stmjpgames = 0
+	end
+end
+
+function _OnFrame()
+	if ReadLong(IsEpicGLVersion) == 0x7265737563697065 and epicgames == 0 then
+		epicgames = 1
+		ConsolePrint("Customize Enemy Card Usage (EPIC GL) - installed")
+	end
+	
+	if ReadLong(IsSteamGLVersion) == 0x7265737563697065 and stmgames == 0 then
+		stmgames = 1
+		ConsolePrint("Customize Enemy Card Usage (Steam GL) - installed")
+	end
+	
+	if ReadLong(IsSteamJPVersion) == 0x7265737563697065 and stmjpgames == 0 then
+		stmjpgames = 1
+		ConsolePrint("Customize Enemy Card Usage (Steam JP) - installed")
+	end
+
+if epicgames == 1 then
+BattleCard = ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(0xAC6190)+0x10,true)+0x10,true)+0x30,true)+0x8,true)+0x8,true)+0x8,true)+0x0,true
+Shadow = BattleCard+0x449
+Soldier = BattleCard+0x459
+LargeBody = BattleCard+0x469
+RedNocturne = BattleCard+0x479
+BlueRhapsody = BattleCard+0x489
+YellowOpera = BattleCard+0x499
+GreenRequiem = BattleCard+0x4A9
+Powerwild = BattleCard+0x4B9
+Bouncywild = BattleCard+0x4C9
+AirSoldier = BattleCard+0x4D9
+Bandit = BattleCard+0x4E9
+FatBandit = BattleCard+0x4F9
+BarrelSpider = BattleCard+0x509
+SearchGhost = BattleCard+0x519
+SeaNeon = BattleCard+0x529
+Scrediver = BattleCard+0x539
+Aquatank = BattleCard+0x549
+WeightKnight = BattleCard+0x559
+Gargoyle = BattleCard+0x569
+Pirate = BattleCard+0x579
+AirPirate = BattleCard+0x589
+Darkball = BattleCard+0x599
+Defender = BattleCard+0x5A9
+Wyvern = BattleCard+0x5B9
+Wizard = BattleCard+0x5C9
+Neoshadow = BattleCard+0x5D9
+WhiteMushroom = BattleCard+0x5E9
+BlackFungus = BattleCard+0x5F9
+CreeperPlant = BattleCard+0x609
+TornadoStep = BattleCard+0x619
+Crescendo = BattleCard+0x629
+GuardArmor = BattleCard+0x639
+ParasiteCage = BattleCard+0x649
+Trickmaster = BattleCard+0x659
+Darkside = BattleCard+0x669
+CardSoldier = BattleCard+0x679
+Hades = BattleCard+0x689
+JafarGenie = BattleCard+0x699
+OogieBoogie = BattleCard+0x6A9
+Ursula = BattleCard+0x6B9
+Hook = BattleCard+0x6C9
+DragonMaleficent = BattleCard+0x6D9
+RikuReplica = BattleCard+0x6E9
+Axel = BattleCard+0x6F9
+Larxene = BattleCard+0x709
+Vexen = BattleCard+0x719
+Marluxia = BattleCard+0x729
+Leaxus = BattleCard+0x739
+Ansem = BattleCard+0x749
+Zexion = BattleCard+0x759
+Xemnas = BattleCard+0x769
+Xigbar = BattleCard+0x779
+Xaldin = BattleCard+0x789
+Saix = BattleCard+0x799
+Demyx = BattleCard+0x7A9
+Luxord = BattleCard+0x7B9
+Roxas = BattleCard+0x7C9
+GoldCard = BattleCard+0x7D9
+PlatinumCard = BattleCard+0x7E9
+WriteByte(Shadow, 99, true)
+WriteByte(Soldier, 99, true)
+WriteByte(LargeBody, 99, true)
+WriteByte(RedNocturne, 99, true)
+WriteByte(BlueRhapsody, 99, true)
+WriteByte(YellowOpera, 99, true)
+WriteByte(GreenRequiem, 99, true)
+WriteByte(Powerwild, 99, true)
+WriteByte(Bouncywild, 99, true)
+WriteByte(AirSoldier, 99, true)
+WriteByte(Bandit, 99, true)
+WriteByte(FatBandit, 99, true)
+WriteByte(BarrelSpider, 99, true)
+WriteByte(SearchGhost, 99, true)
+WriteByte(SeaNeon, 99, true)
+WriteByte(Scrediver, 99, true)
+WriteByte(Aquatank, 99, true)
+WriteByte(WeightKnight, 99, true)
+WriteByte(Gargoyle, 99, true)
+WriteByte(Pirate, 99, true)
+WriteByte(AirPirate, 99, true)
+WriteByte(Darkball, 99, true)
+WriteByte(Defender, 99, true)
+WriteByte(Wyvern, 99, true)
+WriteByte(Wizard, 99, true)
+WriteByte(Neoshadow, 99, true)
+WriteByte(WhiteMushroom, 99, true)
+WriteByte(BlackFungus, 99, true)
+WriteByte(CreeperPlant, 99, true)
+WriteByte(TornadoStep, 99, true)
+WriteByte(Crescendo, 99, true)
+WriteByte(GuardArmor, 99, true)
+WriteByte(ParasiteCage, 99, true)
+WriteByte(Trickmaster, 99, true)
+WriteByte(Darkside, 99, true)
+WriteByte(CardSoldier, 99, true)
+WriteByte(Hades, 99, true)
+WriteByte(JafarGenie, 99, true)
+WriteByte(OogieBoogie, 99, true)
+WriteByte(Ursula, 99, true)
+WriteByte(Hook, 99, true)
+WriteByte(DragonMaleficent, 99, true)
+WriteByte(RikuReplica, 99, true)
+WriteByte(Axel, 99, true)
+WriteByte(Larxene, 99, true)
+WriteByte(Vexen, 99, true)
+WriteByte(Marluxia, 99, true)
+WriteByte(Leaxus, 99, true)
+WriteByte(Ansem, 99, true)
+WriteByte(Zexion, 99, true)
+WriteByte(Xemnas, 99, true)
+WriteByte(Xigbar, 99, true)
+WriteByte(Xaldin, 99, true)
+WriteByte(Saix, 99, true)
+WriteByte(Demyx, 99, true)
+WriteByte(Luxord, 99, true)
+WriteByte(Roxas, 99, true)
+WriteByte(GoldCard, 99, true)
+WriteByte(PlatinumCard, 99, true)
+end
+
+---------- Steam Version
+if stmgames == 1 then
+BattleCard = ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(0xAC6790)+0x10,true)+0x10,true)+0x30,true)+0x8,true)+0x8,true)+0x8,true)+0x0,true
+Shadow = BattleCard+0x449
+Soldier = BattleCard+0x459
+LargeBody = BattleCard+0x469
+RedNocturne = BattleCard+0x479
+BlueRhapsody = BattleCard+0x489
+YellowOpera = BattleCard+0x499
+GreenRequiem = BattleCard+0x4A9
+Powerwild = BattleCard+0x4B9
+Bouncywild = BattleCard+0x4C9
+AirSoldier = BattleCard+0x4D9
+Bandit = BattleCard+0x4E9
+FatBandit = BattleCard+0x4F9
+BarrelSpider = BattleCard+0x509
+SearchGhost = BattleCard+0x519
+SeaNeon = BattleCard+0x529
+Scrediver = BattleCard+0x539
+Aquatank = BattleCard+0x549
+WeightKnight = BattleCard+0x559
+Gargoyle = BattleCard+0x569
+Pirate = BattleCard+0x579
+AirPirate = BattleCard+0x589
+Darkball = BattleCard+0x599
+Defender = BattleCard+0x5A9
+Wyvern = BattleCard+0x5B9
+Wizard = BattleCard+0x5C9
+Neoshadow = BattleCard+0x5D9
+WhiteMushroom = BattleCard+0x5E9
+BlackFungus = BattleCard+0x5F9
+CreeperPlant = BattleCard+0x609
+TornadoStep = BattleCard+0x619
+Crescendo = BattleCard+0x629
+GuardArmor = BattleCard+0x639
+ParasiteCage = BattleCard+0x649
+Trickmaster = BattleCard+0x659
+Darkside = BattleCard+0x669
+CardSoldier = BattleCard+0x679
+Hades = BattleCard+0x689
+JafarGenie = BattleCard+0x699
+OogieBoogie = BattleCard+0x6A9
+Ursula = BattleCard+0x6B9
+Hook = BattleCard+0x6C9
+DragonMaleficent = BattleCard+0x6D9
+RikuReplica = BattleCard+0x6E9
+Axel = BattleCard+0x6F9
+Larxene = BattleCard+0x709
+Vexen = BattleCard+0x719
+Marluxia = BattleCard+0x729
+Leaxus = BattleCard+0x739
+Ansem = BattleCard+0x749
+Zexion = BattleCard+0x759
+Xemnas = BattleCard+0x769
+Xigbar = BattleCard+0x779
+Xaldin = BattleCard+0x789
+Saix = BattleCard+0x799
+Demyx = BattleCard+0x7A9
+Luxord = BattleCard+0x7B9
+Roxas = BattleCard+0x7C9
+GoldCard = BattleCard+0x7D9
+PlatinumCard = BattleCard+0x7E9
+WriteByte(Shadow, 99, true)
+WriteByte(Soldier, 99, true)
+WriteByte(LargeBody, 99, true)
+WriteByte(RedNocturne, 99, true)
+WriteByte(BlueRhapsody, 99, true)
+WriteByte(YellowOpera, 99, true)
+WriteByte(GreenRequiem, 99, true)
+WriteByte(Powerwild, 99, true)
+WriteByte(Bouncywild, 99, true)
+WriteByte(AirSoldier, 99, true)
+WriteByte(Bandit, 99, true)
+WriteByte(FatBandit, 99, true)
+WriteByte(BarrelSpider, 99, true)
+WriteByte(SearchGhost, 99, true)
+WriteByte(SeaNeon, 99, true)
+WriteByte(Scrediver, 99, true)
+WriteByte(Aquatank, 99, true)
+WriteByte(WeightKnight, 99, true)
+WriteByte(Gargoyle, 99, true)
+WriteByte(Pirate, 99, true)
+WriteByte(AirPirate, 99, true)
+WriteByte(Darkball, 99, true)
+WriteByte(Defender, 99, true)
+WriteByte(Wyvern, 99, true)
+WriteByte(Wizard, 99, true)
+WriteByte(Neoshadow, 99, true)
+WriteByte(WhiteMushroom, 99, true)
+WriteByte(BlackFungus, 99, true)
+WriteByte(CreeperPlant, 99, true)
+WriteByte(TornadoStep, 99, true)
+WriteByte(Crescendo, 99, true)
+WriteByte(GuardArmor, 99, true)
+WriteByte(ParasiteCage, 99, true)
+WriteByte(Trickmaster, 99, true)
+WriteByte(Darkside, 99, true)
+WriteByte(CardSoldier, 99, true)
+WriteByte(Hades, 99, true)
+WriteByte(JafarGenie, 99, true)
+WriteByte(OogieBoogie, 99, true)
+WriteByte(Ursula, 99, true)
+WriteByte(Hook, 99, true)
+WriteByte(DragonMaleficent, 99, true)
+WriteByte(RikuReplica, 99, true)
+WriteByte(Axel, 99, true)
+WriteByte(Larxene, 99, true)
+WriteByte(Vexen, 99, true)
+WriteByte(Marluxia, 99, true)
+WriteByte(Leaxus, 99, true)
+WriteByte(Ansem, 99, true)
+WriteByte(Zexion, 99, true)
+WriteByte(Xemnas, 99, true)
+WriteByte(Xigbar, 99, true)
+WriteByte(Xaldin, 99, true)
+WriteByte(Saix, 99, true)
+WriteByte(Demyx, 99, true)
+WriteByte(Luxord, 99, true)
+WriteByte(Roxas, 99, true)
+WriteByte(GoldCard, 99, true)
+WriteByte(PlatinumCard, 99, true)
+end
+
+---------- Steam JP Version
+if stmjpgames == 1 then
+BattleCard = ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(ReadLong(0xAC6790)+0x10,true)+0x10,true)+0x30,true)+0x8,true)+0x8,true)+0x8,true)+0x0,true
+Shadow = BattleCard+0x449
+Soldier = BattleCard+0x459
+LargeBody = BattleCard+0x469
+RedNocturne = BattleCard+0x479
+BlueRhapsody = BattleCard+0x489
+YellowOpera = BattleCard+0x499
+GreenRequiem = BattleCard+0x4A9
+Powerwild = BattleCard+0x4B9
+Bouncywild = BattleCard+0x4C9
+AirSoldier = BattleCard+0x4D9
+Bandit = BattleCard+0x4E9
+FatBandit = BattleCard+0x4F9
+BarrelSpider = BattleCard+0x509
+SearchGhost = BattleCard+0x519
+SeaNeon = BattleCard+0x529
+Scrediver = BattleCard+0x539
+Aquatank = BattleCard+0x549
+WeightKnight = BattleCard+0x559
+Gargoyle = BattleCard+0x569
+Pirate = BattleCard+0x579
+AirPirate = BattleCard+0x589
+Darkball = BattleCard+0x599
+Defender = BattleCard+0x5A9
+Wyvern = BattleCard+0x5B9
+Wizard = BattleCard+0x5C9
+Neoshadow = BattleCard+0x5D9
+WhiteMushroom = BattleCard+0x5E9
+BlackFungus = BattleCard+0x5F9
+CreeperPlant = BattleCard+0x609
+TornadoStep = BattleCard+0x619
+Crescendo = BattleCard+0x629
+GuardArmor = BattleCard+0x639
+ParasiteCage = BattleCard+0x649
+Trickmaster = BattleCard+0x659
+Darkside = BattleCard+0x669
+CardSoldier = BattleCard+0x679
+Hades = BattleCard+0x689
+JafarGenie = BattleCard+0x699
+OogieBoogie = BattleCard+0x6A9
+Ursula = BattleCard+0x6B9
+Hook = BattleCard+0x6C9
+DragonMaleficent = BattleCard+0x6D9
+RikuReplica = BattleCard+0x6E9
+Axel = BattleCard+0x6F9
+Larxene = BattleCard+0x709
+Vexen = BattleCard+0x719
+Marluxia = BattleCard+0x729
+Leaxus = BattleCard+0x739
+Ansem = BattleCard+0x749
+Zexion = BattleCard+0x759
+Xemnas = BattleCard+0x769
+Xigbar = BattleCard+0x779
+Xaldin = BattleCard+0x789
+Saix = BattleCard+0x799
+Demyx = BattleCard+0x7A9
+Luxord = BattleCard+0x7B9
+Roxas = BattleCard+0x7C9
+GoldCard = BattleCard+0x7D9
+PlatinumCard = BattleCard+0x7E9
+WriteByte(Shadow, 99, true)
+WriteByte(Soldier, 99, true)
+WriteByte(LargeBody, 99, true)
+WriteByte(RedNocturne, 99, true)
+WriteByte(BlueRhapsody, 99, true)
+WriteByte(YellowOpera, 99, true)
+WriteByte(GreenRequiem, 99, true)
+WriteByte(Powerwild, 99, true)
+WriteByte(Bouncywild, 99, true)
+WriteByte(AirSoldier, 99, true)
+WriteByte(Bandit, 99, true)
+WriteByte(FatBandit, 99, true)
+WriteByte(BarrelSpider, 99, true)
+WriteByte(SearchGhost, 99, true)
+WriteByte(SeaNeon, 99, true)
+WriteByte(Scrediver, 99, true)
+WriteByte(Aquatank, 99, true)
+WriteByte(WeightKnight, 99, true)
+WriteByte(Gargoyle, 99, true)
+WriteByte(Pirate, 99, true)
+WriteByte(AirPirate, 99, true)
+WriteByte(Darkball, 99, true)
+WriteByte(Defender, 99, true)
+WriteByte(Wyvern, 99, true)
+WriteByte(Wizard, 99, true)
+WriteByte(Neoshadow, 99, true)
+WriteByte(WhiteMushroom, 99, true)
+WriteByte(BlackFungus, 99, true)
+WriteByte(CreeperPlant, 99, true)
+WriteByte(TornadoStep, 99, true)
+WriteByte(Crescendo, 99, true)
+WriteByte(GuardArmor, 99, true)
+WriteByte(ParasiteCage, 99, true)
+WriteByte(Trickmaster, 99, true)
+WriteByte(Darkside, 99, true)
+WriteByte(CardSoldier, 99, true)
+WriteByte(Hades, 99, true)
+WriteByte(JafarGenie, 99, true)
+WriteByte(OogieBoogie, 99, true)
+WriteByte(Ursula, 99, true)
+WriteByte(Hook, 99, true)
+WriteByte(DragonMaleficent, 99, true)
+WriteByte(RikuReplica, 99, true)
+WriteByte(Axel, 99, true)
+WriteByte(Larxene, 99, true)
+WriteByte(Vexen, 99, true)
+WriteByte(Marluxia, 99, true)
+WriteByte(Leaxus, 99, true)
+WriteByte(Ansem, 99, true)
+WriteByte(Zexion, 99, true)
+WriteByte(Xemnas, 99, true)
+WriteByte(Xigbar, 99, true)
+WriteByte(Xaldin, 99, true)
+WriteByte(Saix, 99, true)
+WriteByte(Demyx, 99, true)
+WriteByte(Luxord, 99, true)
+WriteByte(Roxas, 99, true)
+WriteByte(GoldCard, 99, true)
+WriteByte(PlatinumCard, 99, true)
+end
+
+
+end
